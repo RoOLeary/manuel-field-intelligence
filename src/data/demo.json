@@ -1,0 +1,509 @@
+{
+  "tenant": "RoCorp",
+  "currentUserId": "tech-ronan",
+  "disclaimer": "Synthetic data for demonstration only. Retrieval times and validation are simulated.",
+  "appliances": [
+    {
+      "id": "nt-4800-g2",
+      "family": "Northstar NT-4800",
+      "model": "NT-4800",
+      "generation": "Gen 2",
+      "years": "2019–2023",
+      "sku": "NT-4800-G2-5T",
+      "refrigerant": "R-410A"
+    },
+    {
+      "id": "nt-4800-g3",
+      "family": "Northstar NT-4800",
+      "model": "NT-4800",
+      "generation": "Gen 3",
+      "years": "2024–present",
+      "sku": "NT-4800-G3-5T",
+      "refrigerant": "R-454B"
+    },
+    {
+      "id": "nt-4800-g4",
+      "family": "Northstar NT-4800",
+      "model": "NT-4800",
+      "generation": "Gen 4",
+      "years": "2026 pilot",
+      "sku": "NT-4800-G4-5T",
+      "refrigerant": "R-454B"
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-sb-14",
+      "title": "Service Bulletin SB-4800-14",
+      "section": "§3.1 Factory charge"
+    },
+    {
+      "id": "src-sb-18",
+      "title": "Service Bulletin SB-4800-18",
+      "section": "§4.2 Superheat — Gen 3"
+    },
+    {
+      "id": "src-sb-22",
+      "title": "Service Bulletin SB-4800-22",
+      "section": "§2 Electronic EXV — Gen 4"
+    },
+    {
+      "id": "src-field-tip",
+      "title": "Field note · RoCorp",
+      "section": "Recovery practice (community)"
+    }
+  ],
+  "contributors": [
+    {
+      "id": "tech-ronan",
+      "name": "Ró Ó Laoire",
+      "aliases": ["You", "R. Ó Laoire", "Rónán Ó Laoire"],
+      "role": "Field technician",
+      "team": "RoCorp · Dublin",
+      "memberSince": "Mar 2024",
+      "validatedContributions": 6,
+      "tipsGiven": 11,
+      "endorsementsGiven": 6,
+      "answersGiven": 128,
+      "appliancesServed": 46,
+      "acceptedSuggestions": 9,
+      "specialties": ["NT-4800 family", "R-454B recovery", "Factory charge"],
+      "recognitions": [
+        { "label": "Certified · Nordtherm", "tone": "success" },
+        { "label": "Top contributor · Nov", "tone": "warn" },
+        { "label": "F-gas Cat. I", "tone": "neutral" }
+      ],
+      "acceptedTitles": [
+        "Gen 4 uses EXV, not TXV",
+        "Recovery pull to 10 inHg on Gen 3"
+      ],
+      "avatarSrc": "/RoOLaoire.PNG"
+    },
+    {
+      "id": "tech-chen",
+      "name": "Margot Ní Laoire-Vaz",
+      "role": "Refrigeration specialist",
+      "team": "RoCorp · Cork",
+      "memberSince": "Jun 2023",
+      "validatedContributions": 4,
+      "tipsGiven": 7,
+      "answersGiven": 64,
+      "appliancesServed": 22,
+      "acceptedSuggestions": 4,
+      "specialties": ["Electronic EXV", "R-454B", "Gen 4 pilots"],
+      "recognitions": [
+        { "label": "EXV specialist", "tone": "success" },
+        { "label": "F-gas Cat. I", "tone": "neutral" }
+      ],
+      "acceptedTitles": ["EXV hunts for a minute after power cycle"]
+    },
+    {
+      "id": "tech-reyes",
+      "name": "J. Reyes",
+      "role": "Senior technician",
+      "team": "RoCorp · Dublin",
+      "memberSince": "Jan 2022",
+      "validatedContributions": 3,
+      "tipsGiven": 5,
+      "answersGiven": 41,
+      "appliancesServed": 18,
+      "acceptedSuggestions": 2,
+      "specialties": ["Factory charge", "Liquid recovery"],
+      "recognitions": [{ "label": "Recognised on NT-4800", "tone": "warn" }],
+      "acceptedTitles": ["Nameplate charge is at the liquid valve"]
+    },
+    {
+      "id": "tech-walsh",
+      "name": "D. Walsh",
+      "role": "Field technician",
+      "team": "RoCorp · Galway",
+      "memberSince": "Sep 2023",
+      "validatedContributions": 2,
+      "tipsGiven": 4,
+      "answersGiven": 19,
+      "appliancesServed": 11,
+      "acceptedSuggestions": 1,
+      "specialties": ["Charge tables", "Nameplate checks"],
+      "recognitions": [{ "label": "F-gas Cat. I", "tone": "neutral" }],
+      "acceptedTitles": ["Charge table on the nameplate is at the liquid valve"]
+    },
+    {
+      "id": "tech-ndiaye",
+      "name": "S. Ndiaye",
+      "role": "Heating engineer",
+      "team": "RoCorp · Limerick",
+      "memberSince": "Feb 2025",
+      "validatedContributions": 2,
+      "tipsGiven": 3,
+      "answersGiven": 15,
+      "appliancesServed": 8,
+      "acceptedSuggestions": 1,
+      "specialties": ["TXV vs EXV", "Gen 3 metering"],
+      "recognitions": [{ "label": "Rising contributor", "tone": "warn" }],
+      "acceptedTitles": ["Mechanical TXV on Gen 3 — don’t copy Gen 4 EXV steps"]
+    },
+    {
+      "id": "tech-park",
+      "name": "K. Park",
+      "role": "Field technician",
+      "team": "RoCorp · Dublin",
+      "memberSince": "Nov 2024",
+      "validatedContributions": 1,
+      "tipsGiven": 2,
+      "answersGiven": 11,
+      "appliancesServed": 6,
+      "acceptedSuggestions": 1,
+      "specialties": ["NT-4800 Gen 4", "EXV superheat"],
+      "recognitions": [{ "label": "Pilot crew", "tone": "success" }],
+      "acceptedTitles": ["Gen 4 has no TXV spring"]
+    },
+    {
+      "id": "tech-okonkwo",
+      "name": "L. Okonkwo",
+      "role": "Field technician",
+      "team": "RoCorp · Cork",
+      "memberSince": "Apr 2024",
+      "validatedContributions": 1,
+      "tipsGiven": 2,
+      "answersGiven": 9,
+      "appliancesServed": 5,
+      "acceptedSuggestions": 0,
+      "specialties": ["SKU identification", "R-410A"],
+      "recognitions": [{ "label": "F-gas Cat. II", "tone": "neutral" }]
+    },
+    {
+      "id": "tech-berg",
+      "name": "T. Berg",
+      "role": "Field technician",
+      "team": "RoCorp · Belfast",
+      "memberSince": "Aug 2025",
+      "validatedContributions": 1,
+      "tipsGiven": 1,
+      "answersGiven": 6,
+      "appliancesServed": 4,
+      "acceptedSuggestions": 0,
+      "specialties": ["EXV board", "First-boot checks"],
+      "recognitions": [{ "label": "Pilot crew", "tone": "success" }]
+    },
+    {
+      "id": "tech-mchen",
+      "name": "M. Chen",
+      "role": "Service engineer",
+      "team": "RoCorp · Cork",
+      "memberSince": "May 2023",
+      "validatedContributions": 2,
+      "tipsGiven": 2,
+      "answersGiven": 22,
+      "appliancesServed": 9,
+      "acceptedSuggestions": 1,
+      "specialties": ["Service bulletins", "Gen 4 EXV"],
+      "recognitions": [{ "label": "Bulletin reviewer", "tone": "warn" }],
+      "acceptedTitles": ["SB-4800-22 is the only approved EXV note"]
+    }
+  ],
+  "votes": [
+    {
+      "recordId": "rec-reputation",
+      "usefulCount": 14,
+      "endorseCount": 9
+    },
+    {
+      "recordId": "rec-speed-store",
+      "usefulCount": 12,
+      "endorseCount": 8
+    },
+    {
+      "recordId": "rec-accuracy",
+      "usefulCount": 8,
+      "endorseCount": 6
+    }
+  ],
+  "records": [
+    {
+      "id": "rec-speed-ai",
+      "scenario": "speed",
+      "path": "ai",
+      "displayedMs": 3210,
+      "applianceId": "nt-4800-g2",
+      "validation": "unverified",
+      "incomplete": false,
+      "sourceId": "src-sb-14",
+      "contributorId": null,
+      "weeklyTop": false,
+      "confidence": "medium",
+      "body": "Typical factory charge for an NT-4800 5-ton is around 12.4 lb of R-410A at the liquid service valve. Confirm the nameplate — charge tables are not the same across generations."
+    },
+    {
+      "id": "rec-speed-store",
+      "scenario": "speed",
+      "path": "datastore",
+      "displayedMs": 48,
+      "applianceId": "nt-4800-g2",
+      "validation": "validated",
+      "incomplete": false,
+      "sourceId": "src-sb-14",
+      "contributorId": null,
+      "weeklyTop": false,
+      "confidence": "high",
+      "body": "NT-4800 Gen 2 (SKU NT-4800-G2-5T): factory charge is 12.4 lb (5.62 kg) R-410A at the liquid service valve, cooling mode, 95°F outdoor. Do not use Gen 3 / R-454B charge tables on this generation."
+    },
+    {
+      "id": "rec-accuracy",
+      "scenario": "accuracy",
+      "path": "datastore",
+      "displayedMs": 52,
+      "applianceId": "nt-4800-g3",
+      "validation": "validated",
+      "incomplete": false,
+      "sourceId": "src-sb-18",
+      "contributorId": null,
+      "weeklyTop": false,
+      "confidence": "high",
+      "body": "NT-4800 Gen 3 only (SKU NT-4800-G3-5T, R-454B). Target superheat is 12–14°F at the suction service valve after 15 minutes runtime. Gen 2 R-410A targets do not apply — the Gen 3 coil and metering device were redesigned."
+    },
+    {
+      "id": "rec-enrich-gap",
+      "scenario": "enrich",
+      "path": "ai",
+      "displayedMs": 2380,
+      "applianceId": "nt-4800-g4",
+      "validation": "gap",
+      "incomplete": true,
+      "sourceId": "src-sb-18",
+      "contributorId": null,
+      "weeklyTop": false,
+      "confidence": "low",
+      "body": "I don’t have an approved Gen 4 metering record. Gen 3 uses a mechanical TXV targeting 12–14°F superheat. Gen 4 may differ — treat this as incomplete and do not copy the Gen 3 spring setting."
+    },
+    {
+      "id": "rec-enrich-approved",
+      "scenario": "enrich",
+      "path": "datastore",
+      "displayedMs": 41,
+      "applianceId": "nt-4800-g4",
+      "validation": "validated",
+      "incomplete": false,
+      "sourceId": "src-sb-22",
+      "contributorId": null,
+      "weeklyTop": false,
+      "confidence": "high",
+      "active": false,
+      "body": "NT-4800 Gen 4 (SKU NT-4800-G4-5T) does not use a TXV. It uses an electronic EXV. Target superheat 6–8°F after 12 minutes; subcooling 10°F ±1. Do not apply Gen 3 TXV spring settings."
+    },
+    {
+      "id": "rec-reputation",
+      "scenario": "reputation",
+      "path": "datastore",
+      "displayedMs": 55,
+      "applianceId": "nt-4800-g3",
+      "validation": "validated",
+      "incomplete": false,
+      "sourceId": "src-field-tip",
+      "contributorId": "tech-ronan",
+      "weeklyTop": true,
+      "confidence": "high",
+      "body": "When recovering an NT-4800, pull to 10 inHg and wait five minutes before breaking vacuum — the accumulator holds extra charge. Liquid recovery through the king valve is faster than vapour-only on the Gen 3 coil."
+    }
+  ],
+  "correction": {
+    "title": "Gen 4 uses EXV, not TXV",
+    "body": "Gen 4 dropped the mechanical TXV. Electronic EXV: SH 6–8°F after 12 min; SC 10°F ±1. See SB-4800-22. Don’t copy Gen 3 TXV spring settings."
+  },
+  "applianceInsights": [
+    {
+      "applianceId": "nt-4800-g2",
+      "engagement": {
+        "score": 72,
+        "questionsThisWeek": 31,
+        "usefulMarks": 48,
+        "endorsements": 18
+      },
+      "goToPerson": {
+        "contributorId": "tech-ronan",
+        "reason": "Most validated factory-charge answers on Gen 2",
+        "tipCount": 4,
+        "suggestedQuestion": "What’s the factory charge for the NT-4800 Gen 2?"
+      },
+      "topQuestions": [
+        {
+          "text": "What’s the factory charge for the NT-4800 Gen 2?",
+          "askCount": 47,
+          "scenario": "speed"
+        },
+        {
+          "text": "Liquid line size on the 5-ton coil?",
+          "askCount": 19,
+          "scenario": "speed"
+        }
+      ],
+      "recentQuestions": [
+        {
+          "text": "Is the charge label on suction or liquid service?",
+          "technician": "Margot Ní Laoire-Vaz",
+          "relativeTime": "22 min ago",
+          "usefulCount": 18
+        },
+        {
+          "text": "Nameplate says 12.4 lb — still R-410A for this SKU?",
+          "technician": "L. Okonkwo",
+          "relativeTime": "Yesterday",
+          "usefulCount": 7
+        },
+        {
+          "text": "Subcooling check before declaring charge OK on this SKU?",
+          "technician": "D. Walsh",
+          "relativeTime": "2 days ago",
+          "usefulCount": 3
+        }
+      ],
+      "tips": [
+        {
+          "text": "Charge table on the nameplate is at the liquid valve — don’t use suction port readings for factory mass.",
+          "usefulCount": 9,
+          "technician": "D. Walsh",
+          "relativeTime": "3 days ago"
+        },
+        {
+          "text": "If the nameplate is faded, the van’s Gen 2 charge card is the approved figure — don’t guess from a Gen 3 sticker.",
+          "usefulCount": 6,
+          "technician": "J. Reyes",
+          "relativeTime": "Yesterday"
+        },
+        {
+          "text": "Confirm R-410A on the SKU before you connect gauges. A few G2 chassis in the fleet got mis-labelled after a coil swap.",
+          "usefulCount": 4,
+          "technician": "Margot Ní Laoire-Vaz",
+          "relativeTime": "Tuesday"
+        }
+      ]
+    },
+    {
+      "applianceId": "nt-4800-g3",
+      "engagement": {
+        "score": 86,
+        "questionsThisWeek": 44,
+        "usefulMarks": 67,
+        "endorsements": 29
+      },
+      "goToPerson": {
+        "contributorId": "tech-ronan",
+        "reason": "Go-to for recovery & R-454B on this generation",
+        "tipCount": 3,
+        "suggestedQuestion": "Any field tips for recovering refrigerant on the NT-4800?"
+      },
+      "topQuestions": [
+        {
+          "text": "Superheat target for the NT-4800 Gen 3 at the service valve?",
+          "askCount": 38,
+          "scenario": "accuracy"
+        },
+        {
+          "text": "Any field tips for recovering refrigerant on the NT-4800?",
+          "askCount": 22,
+          "scenario": "reputation"
+        }
+      ],
+      "recentQuestions": [
+        {
+          "text": "R-454B recovery — pull to 10 inHg enough on Gen 3?",
+          "technician": "R. Ó Laoire",
+          "relativeTime": "1 hr ago",
+          "usefulCount": 24
+        },
+        {
+          "text": "Gen 3 superheat — same as Gen 2 chart?",
+          "technician": "J. Reyes",
+          "relativeTime": "3 hr ago",
+          "usefulCount": 6
+        },
+        {
+          "text": "Line set max length before factory charge is off?",
+          "technician": "S. Ndiaye",
+          "relativeTime": "Tuesday",
+          "usefulCount": 12
+        }
+      ],
+      "tips": [
+        {
+          "text": "Mechanical TXV on Gen 3; don’t assume Gen 4 EXV steps apply on this truck.",
+          "usefulCount": 6,
+          "technician": "S. Ndiaye",
+          "relativeTime": "Last week"
+        },
+        {
+          "text": "Accumulator holds extra charge — wait five minutes after pull-down before declaring recovery done.",
+          "usefulCount": 14,
+          "technician": "Ró Ó Laoire",
+          "relativeTime": "Yesterday"
+        },
+        {
+          "text": "R-454B recovery bottles fill faster than they look — weigh mid-pull so you don’t vent the last kilo.",
+          "usefulCount": 8,
+          "technician": "J. Reyes",
+          "relativeTime": "4 hr ago"
+        }
+      ]
+    },
+    {
+      "applianceId": "nt-4800-g4",
+      "engagement": {
+        "score": 41,
+        "questionsThisWeek": 12,
+        "usefulMarks": 19,
+        "endorsements": 7
+      },
+      "goToPerson": {
+        "contributorId": "tech-ronan",
+        "reason": "Tagged Gen 4 EXV gap · week’s top validated tip",
+        "tipCount": 2,
+        "suggestedQuestion": "TXV setting for the NT-4800 Gen 4?"
+      },
+      "topQuestions": [
+        {
+          "text": "TXV setting for the NT-4800 Gen 4?",
+          "askCount": 11,
+          "scenario": "enrich"
+        },
+        {
+          "text": "Electronic EXV superheat after startup?",
+          "askCount": 8,
+          "scenario": "enrich"
+        }
+      ],
+      "recentQuestions": [
+        {
+          "text": "Pilot unit — is SB-4800-22 the only approved EXV note?",
+          "technician": "M. Chen",
+          "relativeTime": "45 min ago",
+          "usefulCount": 9
+        },
+        {
+          "text": "Can I copy Gen 3 TXV spring chart for this chassis?",
+          "technician": "K. Park",
+          "relativeTime": "Today",
+          "usefulCount": 4
+        },
+        {
+          "text": "EXV board flash after power cycle — normal on first boot?",
+          "technician": "T. Berg",
+          "relativeTime": "Last week",
+          "usefulCount": 2
+        }
+      ],
+      "tips": [
+        {
+          "text": "Gen 4 has no TXV spring — if your answer mentions a spring, it’s the wrong generation.",
+          "usefulCount": 7,
+          "technician": "K. Park",
+          "relativeTime": "2 days ago"
+        },
+        {
+          "text": "After a power cycle the EXV hunts for about a minute. Don’t chase superheat until it settles.",
+          "usefulCount": 5,
+          "technician": "Margot Ní Laoire-Vaz",
+          "relativeTime": "This morning"
+        }
+      ]
+    }
+  ]
+}
